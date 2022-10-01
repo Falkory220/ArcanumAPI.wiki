@@ -1,1 +1,1 @@
-Welcome to the ArcanumAPI wiki!
+https://falkory220.github.io/ArcanumAPI/
